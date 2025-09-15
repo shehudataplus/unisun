@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unisun Solar - Professional Solar-Inverter Systems</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <script src="https://js.paystack.co/v1/inline.js"></script>
+    <script src="assets/js/paystack-config.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-left">
+                    <div class="logo-block">
+                        <img src="assets\img\products\unisun_logo.jpg" alt="Unisun Solar Logo">
+                        <span class="logo-text">Unisun Solar</span>
+                    </div>
+                </div>
+                
+                <div class="nav-center">
+                    <ul class="nav-menu">
+                        <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                        <li class="nav-item"><a href="#products" class="nav-link">Products</a></li>
+                        <li class="nav-item"><a href="#services" class="nav-link">Services</a></li>
+                        <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                        <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="nav-right">
+                    <div class="nav-actions">
+                        <a href="#login" class="nav-link login-btn" title="Login">
+                            <i class="fas fa-user"></i>
+                            <span class="nav-text">Login</span>
+                        </a>
+                        <a href="#cart" class="nav-link cart-icon" id="cart-toggle" title="Shopping Cart">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span class="cart-count" id="cart-count">0</span>
+                            <span class="nav-text">Cart</span>
+                        </a>
+                    </div>
+                    <div class="nav-toggle" id="mobile-menu">
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+
+
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="hero-graphic"></div>
+            <div class="hero-slideshow">
+                <div class="slide active">
+                    <img src="assets/img/products/slide01.jpg" alt="Solar Solutions Slide 1">
+                </div>
+                <div class="slide">
+                    <img src="assets/img/products/slide02.jpg" alt="Solar Solutions Slide 2">
+                </div>
+                <div class="slide">
+                    <img src="assets/img/products/slide03.jpg" alt="Solar Solutions Slide 3">
+                </div>
+            </div>
+        </div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1>Professional Solar-Inverter Power Solutions</h1>
+                <p>Leading provider of high-quality Solar-Inverter systems for residential, commercial, and industrial applications. Reliable power when you need it most.</p>
+                <div class="hero-buttons">
+                    <a href="#products" class="btn btn-primary">View Products</a>
+                    <a href="#contact" class="btn btn-secondary">Get Quote</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <i class="fas fa-bolt hero-icon"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Solar & Inverter Products</h2>
+                <p>Comprehensive range of solar panels and power inverters for every need</p>
+            </div>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="C:\web projects\unisun solar\assets\img\products\Monocrystalline Solar Panel 300W\solar_panel1001.jpg" alt="Solar Panel 300W">
+                    </div>
+                    <div class="product-info">
+                        <h3>Monocrystalline Solar Panel 300W</h3>
+                        <p>High-efficiency solar panel perfect for residential installations.</p>
+                        <div class="product-specs">
+                            <span>300W Output</span>
+                            <span>25 Year Warranty</span>
+                            <span>21% Efficiency</span>
+                        </div>
+                        <div class="product-price">$299.99</div>
+                        <button class="btn btn-primary add-to-cart" data-product-id="solar-300w" data-product-name="Solar Panel 300W" data-product-price="299.99">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://via.placeholder.com/300x200/2196F3/white?text=Residential+Inverter" alt="Residential Inverter">
+                    </div>
+                    <div class="product-info">
+                        <h3>Residential Inverter 3000W</h3>
+                        <p>Perfect for home backup power systems. Reliable, efficient, and easy to install.</p>
+                        <div class="product-specs">
+                            <span>3000W Capacity</span>
+                            <span>Pure Sine Wave</span>
+                            <span>Battery Backup</span>
+                        </div>
+                        <div class="product-price">$599.99</div>
+                        <button class="btn btn-primary add-to-cart" data-product-id="inverter-3000w" data-product-name="Residential Inverter 3000W" data-product-price="599.99">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://via.placeholder.com/300x200/FF9800/white?text=Commercial+Inverter" alt="Commercial Inverter">
+                    </div>
+                    <div class="product-info">
+                        <h3>Commercial Inverter 10KW</h3>
+                        <p>Heavy-duty solutions for businesses and commercial applications.</p>
+                        <div class="product-specs">
+                            <span>10KW Capacity</span>
+                            <span>Grid-tie Capable</span>
+                            <span>Remote Monitoring</span>
+                        </div>
+                        <div class="product-price">$2,499.99</div>
+                        <button class="btn btn-primary add-to-cart" data-product-id="inverter-10kw" data-product-name="Commercial Inverter 10KW" data-product-price="2499.99">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://via.placeholder.com/300x200/9C27B0/white?text=Battery+Pack" alt="Battery Pack">
+                    </div>
+                    <div class="product-info">
+                        <h3>Lithium Battery Pack 100Ah</h3>
+                        <p>High-capacity lithium battery for energy storage systems.</p>
+                        <div class="product-specs">
+                            <span>100Ah Capacity</span>
+                            <span>12V System</span>
+                            <span>10 Year Warranty</span>
+                        </div>
+                        <div class="product-price">$899.99</div>
+                        <button class="btn btn-primary add-to-cart" data-product-id="battery-100ah" data-product-name="Lithium Battery Pack 100Ah" data-product-price="899.99">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="C:\web projects\unisun solar\assets\img\products\Lithium Battery Pack 100Ah\Lithium Battery.jpg" alt="Charge Controller">
+                    </div>
+                    <div class="product-info">
+                        <h3>MPPT Charge Controller 60A</h3>
+                        <p>Maximum Power Point Tracking charge controller for optimal efficiency.</p>
+                        <div class="product-specs">
+                            <span>60A Rating</span>
+                            <span>MPPT Technology</span>
+                            <span>LCD Display</span>
+                        </div>
+                        <div class="product-price">$199.99</div>
+                        <button class="btn btn-primary add-to-cart" data-product-id="controller-60a" data-product-name="MPPT Charge Controller 60A" data-product-price="199.99">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="C:\web projects\unisun solar\assets\img\products\Complete Solar Kit 1500W\complete_kits.jpg" alt="Solar Kit">
+                    </div>
+                    <div class="product-info">
+                        <h3>Complete Solar Kit 1500W</h3>
+                        <p>Everything you need for a complete solar power system installation.</p>
+                        <div class="product-specs">
+                            <span>1500W System</span>
+                            <span>Complete Kit</span>
+                            <span>Installation Guide</span>
+                        </div>
+                        <div class="product-price">$1,999.99</div>
+                        <button class="btn btn-primary add-to-cart" data-product-id="solar-kit-1500w" data-product-name="Complete Solar Kit 1500W" data-product-price="1999.99">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Services</h2>
+                <p>Complete power solutions from consultation to maintenance</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-item">
+                    <i class="fas fa-tools"></i>
+                    <h3>Installation</h3>
+                    <p>Professional installation by certified technicians</p>
+                </div>
+                <div class="service-item">
+                    <i class="fas fa-cog"></i>
+                    <h3>Maintenance</h3>
+                    <p>Regular maintenance and performance optimization</p>
+                </div>
+                <div class="service-item">
+                    <i class="fas fa-headset"></i>
+                    <h3>24/7 Support</h3>
+                    <p>Round-the-clock technical support and assistance</p>
+                </div>
+                <div class="service-item">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Warranty</h3>
+                    <p>Comprehensive warranty coverage on all products</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>About Unisun Solar</h2>
+                    <p>With over 15 years of experience in the power industry, Unisun Solar has established itself as a trusted provider of high-quality inverter systems. We specialize in delivering reliable, efficient, and cost-effective power solutions for residential, commercial, and industrial applications.</p>
+                    <div class="stats">
+                        <div class="stat">
+                            <h3>5000+</h3>
+                            <p>Installations</p>
+                        </div>
+                        <div class="stat">
+                            <h3>15+</h3>
+                            <p>Years Experience</p>
+                        </div>
+                        <div class="stat">
+                            <h3>24/7</h3>
+                            <p>Support</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <i class="fas fa-solar-panel"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Contact Us</h2>
+                <p>Get in touch for a free consultation and quote</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>Address</h3>
+                            <p>123 Power Street<br>Energy City, EC 12345</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h3>Phone</h3>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>Email</h3>
+                            <p>info@romauldpower.com</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" placeholder="Your Phone">
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shopping Cart Sidebar -->
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>Shopping Cart</h3>
+            <button class="cart-close" id="cart-close">&times;</button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Cart items will be dynamically added here -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <strong>Total: $<span id="cart-total">0.00</span></strong>
+            </div>
+            <button class="btn btn-primary btn-full" id="checkout-btn">Proceed to Checkout</button>
+            <button class="btn btn-secondary btn-full" id="clear-cart">Clear Cart</button>
+        </div>
+    </div>
+
+    <!-- Cart Overlay -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+
+    <!-- Checkout Modal -->
+    <div class="checkout-modal" id="checkout-modal">
+        <div class="checkout-content">
+            <div class="checkout-header">
+                <h2>Checkout</h2>
+                <button class="checkout-close" id="checkout-close">&times;</button>
+            </div>
+            <div class="checkout-body">
+                <div class="checkout-sections">
+                    <div class="checkout-section">
+                        <h3>Order Summary</h3>
+                        <div class="order-summary" id="order-summary">
+                            <!-- Order items will be displayed here -->
+                        </div>
+                        <div class="order-total">
+                            <strong>Total: $<span id="order-total">0.00</span></strong>
+                        </div>
+                    </div>
+                    <div class="checkout-section">
+                        <h3>Customer Information</h3>
+                        <form class="checkout-form" id="checkout-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="first-name">First Name *</label>
+                                    <input type="text" id="first-name" name="firstName" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="last-name">Last Name *</label>
+                                    <input type="text" id="last-name" name="lastName" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" name="phone" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="address">Street Address *</label>
+                                <input type="text" id="address" name="address" required>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="city">City *</label>
+                                    <input type="text" id="city" name="city" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="state">State *</label>
+                                    <input type="text" id="state" name="state" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="zip">ZIP Code *</label>
+                                    <input type="text" id="zip" name="zip" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="notes">Special Instructions</label>
+                                <textarea id="notes" name="notes" rows="3" placeholder="Any special delivery instructions or notes..."></textarea>
+                            </div>
+                            <div class="payment-section">
+                                <h4>Payment Method</h4>
+                                <div class="payment-options">
+                                    <label class="payment-option">
+                                        <input type="radio" name="payment" value="paystack" checked>
+                                        <span><i class="fas fa-credit-card"></i> Pay with Paystack</span>
+                                    </label>
+                                    <label class="payment-option">
+                                        <input type="radio" name="payment" value="bank">
+                                        <span><i class="fas fa-university"></i> Bank Transfer</span>
+                                    </label>
+                                    <label class="payment-option">
+                                        <input type="radio" name="payment" value="cash">
+                                        <span><i class="fas fa-money-bill"></i> Cash on Delivery</span>
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="checkout-actions">
+                                <button type="submit" class="btn btn-primary btn-large">Place Order</button>
+                                <button type="button" class="btn btn-secondary" id="back-to-cart">Back to Cart</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Checkout Overlay -->
+    <div class="checkout-overlay" id="checkout-overlay"></div>
+
+    <!-- Order Confirmation Modal -->
+    <div class="confirmation-modal" id="confirmation-modal">
+        <div class="confirmation-content">
+            <div class="confirmation-header">
+                <i class="fas fa-check-circle"></i>
+                <h2>Order Confirmed!</h2>
+            </div>
+            <div class="confirmation-body">
+                <p>Thank you for your order. We have received your request and will contact you shortly to confirm the details and arrange delivery.</p>
+                <div class="order-details">
+                    <h4>Order Number: <span id="order-number">#12345</span></h4>
+                    <p>A confirmation email has been sent to your email address.</p>
+                </div>
+                <button class="btn btn-primary" id="close-confirmation">Continue Shopping</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Login Modal -->
+    <div class="login-modal" id="login-modal">
+        <div class="login-content">
+            <div class="login-header">
+                <h2>Account</h2>
+                <button class="login-close" id="login-close">&times;</button>
+            </div>
+            <div class="login-body">
+                <div class="login-tabs">
+                    <button class="tab-btn active" data-tab="login">Login</button>
+                    <button class="tab-btn" data-tab="register">Register</button>
+                </div>
+                <div class="tab-content active" id="login-tab">
+                    <form class="login-form">
+                        <div class="form-group">
+                            <label for="login-email">Email Address</label>
+                            <input type="email" id="login-email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="login-password">Password</label>
+                            <input type="password" id="login-password" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Login</button>
+                        <p class="form-note">Don't have an account? <a href="#" class="switch-tab" data-tab="register">Register here</a></p>
+                    </form>
+                </div>
+                <div class="tab-content" id="register-tab">
+                    <form class="register-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="reg-first-name">First Name</label>
+                                <input type="text" id="reg-first-name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="reg-last-name">Last Name</label>
+                                <input type="text" id="reg-last-name" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="reg-email">Email Address</label>
+                            <input type="email" id="reg-email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="reg-password">Password</label>
+                            <input type="password" id="reg-password" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="reg-confirm-password">Confirm Password</label>
+                            <input type="password" id="reg-confirm-password" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Register</button>
+                        <p class="form-note">Already have an account? <a href="#" class="switch-tab" data-tab="login">Login here</a></p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Unisun Solar</h3>
+                    <p>Your trusted partner for reliable power solutions.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#about">About</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Products</h4>
+                    <ul>
+                        <li><a href="#">Residential Inverters</a></li>
+                        <li><a href="#">Commercial Systems</a></li>
+                        <li><a href="#">Industrial Solutions</a></li>
+                        <li><a href="#">Accessories</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                    <p><i class="fas fa-envelope"></i> info@romauldpower.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Power Street, Energy City</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Unisun Solar. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+    <script src="assets/js/ecommerce.js"></script>
+</body>
+</html>
